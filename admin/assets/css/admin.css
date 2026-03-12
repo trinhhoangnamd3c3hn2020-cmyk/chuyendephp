@@ -1,0 +1,78 @@
+body {
+    overflow-x: hidden;
+    background-color: #f4f6f9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#wrapper {
+    display: flex;
+}
+
+#sidebar-wrapper {
+    min-height: 100vh;
+    margin-left: -16rem;
+    transition: margin .25s ease-out;
+    background-color: #343a40;
+    color: #fff;
+    width: 16rem;
+}
+
+#sidebar-wrapper .sidebar-heading {
+    padding: 1rem 1.25rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    background-color: #212529;
+    color: #ffd400; /* TGDD Yellow accent */
+    text-align: center;
+}
+
+#sidebar-wrapper .list-group {
+    width: 16rem;
+}
+
+#sidebar-wrapper .list-group-item {
+    background-color: #343a40;
+    color: #adb5bd;
+    border: none;
+    padding: 1rem 1.25rem;
+}
+
+#sidebar-wrapper .list-group-item:hover {
+    background-color: #495057;
+    color: #fff;
+    text-decoration: none;
+}
+
+#sidebar-wrapper .list-group-item.active {
+    background-color: #ffd400;
+    color: #000;
+    font-weight: bold;
+}
+
+#page-content-wrapper {
+    min-width: 100vw;
+    flex: 1;
+}
+
+@media (min-width: 768px) {
+    #sidebar-wrapper {
+        margin-left: 0;
+    }
+    #page-content-wrapper {
+        min-width: 0;
+        width: 100%;
+    }
+}
+
+.card-dashboard {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0.15rem 1.75rem 0 rgba(58, 59, 69, 0.15);
+    transition: transform 0.2s;
+}
+
+.card-dashboard:hover {
+    transform: translateY(-5px);
+}
+
+.text-gray-800 { color: #5a5c69!important; }

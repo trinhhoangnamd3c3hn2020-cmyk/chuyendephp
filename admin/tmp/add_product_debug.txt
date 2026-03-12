@@ -1,0 +1,532 @@
+--- 2026-03-11 15:40:34 ---
+POST: Array
+(
+    [name] => pin sạc dự phòng 20000mah
+    [price] => 500000
+    [stock_quantity] => 4
+    [description] => 
+    [category_id] => 2
+    [promo_category_id] => 
+    [discount_percent] => 0
+)
+
+FILES: Array
+(
+    [image] => Array
+        (
+            [name] => pin-sac-du-phong-20000mah-type-c-pd-qc-3-0-33w-xiaomi-pb2030mi-be-3-638729903239967103-750x500.jpg
+            [full_path] => pin-sac-du-phong-20000mah-type-c-pd-qc-3-0-33w-xiaomi-pb2030mi-be-3-638729903239967103-750x500.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php9869.tmp
+            [error] => 0
+            [size] => 13906
+        )
+
+)
+
+Result: OK
+
+--- 2026-03-11 15:41:06 ---
+POST: Array
+(
+    [name] => pin sac du phong polymer
+    [price] => 300000
+    [stock_quantity] => 7
+    [description] => 
+    [category_id] => 2
+    [promo_category_id] => 
+    [discount_percent] => 0
+)
+
+FILES: Array
+(
+    [image] => Array
+        (
+            [name] => sac-du-phong-polymer-khong-day-magnetic-qi2-2-type-c-pd-30w-ugreen-pb773-01-638925786690611052-750x500.jpg
+            [full_path] => sac-du-phong-polymer-khong-day-magnetic-qi2-2-type-c-pd-30w-ugreen-pb773-01-638925786690611052-750x500.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php1337.tmp
+            [error] => 0
+            [size] => 17148
+        )
+
+)
+
+Result: OK
+
+--- 2026-03-11 15:41:40 ---
+POST: Array
+(
+    [name] => pin sac dự phòng pro 30w
+    [price] => 200000
+    [stock_quantity] => 6
+    [description] => 
+    [category_id] => 2
+    [promo_category_id] => 
+    [discount_percent] => 0
+)
+
+FILES: Array
+(
+    [image] => Array
+        (
+            [name] => baseus-comet-pro-30w-comet-pro-e0027y-kem-cap-lightning-va-type-c-xanh1-638943071774029607-750x500.jpg
+            [full_path] => baseus-comet-pro-30w-comet-pro-e0027y-kem-cap-lightning-va-type-c-xanh1-638943071774029607-750x500.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php98B4.tmp
+            [error] => 0
+            [size] => 10613
+        )
+
+)
+
+Result: OK
+
+--- 2026-03-11 15:42:13 ---
+POST: Array
+(
+    [name] => pin sạc dự phòng 45w
+    [price] => 500000
+    [stock_quantity] => 6
+    [description] => 
+    [category_id] => 2
+    [promo_category_id] => 
+    [discount_percent] => 0
+)
+
+FILES: Array
+(
+    [image] => Array
+        (
+            [name] => baseus-picogo-45w-am61-e0028v-kem-cap-type-c-01-638999241719624643-750x500.jpg
+            [full_path] => baseus-picogo-45w-am61-e0028v-kem-cap-type-c-01-638999241719624643-750x500.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php19BC.tmp
+            [error] => 0
+            [size] => 15458
+        )
+
+)
+
+Result: OK
+
+--- 2026-03-11 15:42:56 ---
+POST: Array
+(
+    [name] => pin sạc dự phòng 20000mah
+    [price] => 500000
+    [stock_quantity] => 7
+    [description] => 
+    [category_id] => 2
+    [promo_category_id] => 
+    [discount_percent] => 0
+)
+
+FILES: Array
+(
+    [image] => Array
+        (
+            [name] => pin-sac-du-phong-20000mah-type-c-pd-qc-3-0-67w-ugreen-pb550-kem-cap-type-c-01-638925908366429842-750x500.jpg
+            [full_path] => pin-sac-du-phong-20000mah-type-c-pd-qc-3-0-67w-ugreen-pb550-kem-cap-type-c-01-638925908366429842-750x500.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\phpC0EA.tmp
+            [error] => 0
+            [size] => 17743
+        )
+
+)
+
+Result: OK
+
+--- 2026-03-11 15:43:40 ---
+POST: Array
+(
+    [name] => pin sạc dự phòng 50w
+    [price] => 600000
+    [stock_quantity] => 6
+    [description] => 
+    [category_id] => 2
+    [promo_category_id] => 
+    [discount_percent] => 0
+)
+
+FILES: Array
+(
+    [image] => Array
+        (
+            [name] => pin-sac-du-phong-polymer-20000mah-type-c-pd-qc-3-0-45w-xmobile-mh803-kem-cap-lightning-va-type-c-den-1-638812901392324784-750x500.jpg
+            [full_path] => pin-sac-du-phong-polymer-20000mah-type-c-pd-qc-3-0-45w-xmobile-mh803-kem-cap-lightning-va-type-c-den-1-638812901392324784-750x500.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php6B06.tmp
+            [error] => 0
+            [size] => 17381
+        )
+
+)
+
+Result: OK
+
+--- 2026-03-11 15:48:26 ---
+POST: Array
+(
+    [name] => Bộ sạc nhanh 4 cổng USB Type-C 140W Anker Zolo B2697 kèm Cáp Type C - Type C
+    [price] => 300000
+    [stock_quantity] => 6
+    [description] => 
+    [category_id] => -1
+    [promo_category_id] => 
+    [discount_percent] => 30
+)
+
+FILES: Array
+(
+    [image] => Array
+        (
+            [name] => 1.jpg
+            [full_path] => 1.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\phpC8D3.tmp
+            [error] => 0
+            [size] => 18882
+        )
+
+)
+
+Result: OK
+
+--- 2026-03-11 15:48:58 ---
+POST: Array
+(
+    [name] => Bộ sạc nhanh 2 cổng USB Type-C QC3.0 PD 100W Baseus CCGAN100E5 kèm Cáp Type C - Type C
+    [price] => 500000
+    [stock_quantity] => 5
+    [description] => 
+    [category_id] => 5
+    [promo_category_id] => 
+    [discount_percent] => 0
+)
+
+FILES: Array
+(
+    [image] => Array
+        (
+            [name] => 2.jpg
+            [full_path] => 2.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php474B.tmp
+            [error] => 0
+            [size] => 18760
+        )
+
+)
+
+Result: OK
+
+--- 2026-03-11 15:49:34 ---
+POST: Array
+(
+    [name] => Sạc nhanh 4 cổng USB Type-C PD 100W Ugreen Robot Uno X688 45515B
+    [price] => 400000
+    [stock_quantity] => 7
+    [description] => 
+    [category_id] => 5
+    [promo_category_id] => 
+    [discount_percent] => 0
+)
+
+FILES: Array
+(
+    [image] => Array
+        (
+            [name] => 3.jpg
+            [full_path] => 3.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\phpD340.tmp
+            [error] => 0
+            [size] => 29493
+        )
+
+)
+
+Result: OK
+
+--- 2026-03-11 15:50:20 ---
+POST: Array
+(
+    [name] => Bộ sạc nhanh 3 cổng USB Type C IQ4 GaN 100W Anker B121B kèm Cáp Type C - Type C
+    [price] => 300000
+    [stock_quantity] => 6
+    [description] => 
+    [category_id] => 5
+    [promo_category_id] => 
+    [discount_percent] => 0
+)
+
+FILES: Array
+(
+    [image] => Array
+        (
+            [name] => 4.jpg
+            [full_path] => 4.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php85E8.tmp
+            [error] => 0
+            [size] => 17257
+        )
+
+)
+
+Result: OK
+
+--- 2026-03-11 15:52:46 ---
+POST: Array
+(
+    [name] => Sạc nhanh Type-C QC4.0+ PD 30W Ugreen Nexode CD319
+    [price] => 100000
+    [stock_quantity] => 5
+    [description] => 
+    [category_id] => -1
+    [promo_category_id] => 
+    [discount_percent] => 20
+)
+
+FILES: Array
+(
+    [image] => Array
+        (
+            [name] => 5.jpg
+            [full_path] => 5.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\phpC1A0.tmp
+            [error] => 0
+            [size] => 20920
+        )
+
+)
+
+Result: OK
+
+--- 2026-03-11 15:54:12 ---
+POST: Array
+(
+    [name] => Cáp sạc nhanh Type-C - Lightning 20W 1m Baseus Titanium Alloy CB000135
+    [price] => 300000
+    [stock_quantity] => 6
+    [description] => 
+    [category_id] => 5
+    [promo_category_id] => 
+    [discount_percent] => 0
+)
+
+FILES: Array
+(
+    [image] => Array
+        (
+            [name] => 6.jpg
+            [full_path] => 6.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php1153.tmp
+            [error] => 0
+            [size] => 13140
+        )
+
+)
+
+Result: OK
+
+--- 2026-03-11 15:59:32 ---
+POST: Array
+(
+    [name] => Miếng dán kính cường lực iPhone 16 Premium Jincase 
+    [price] => 40000
+    [stock_quantity] => 7
+    [description] => 
+    [category_id] => 1
+    [promo_category_id] => 
+    [discount_percent] => 0
+)
+
+FILES: Array
+(
+    [image] => Array
+        (
+            [name] => 7.jpg
+            [full_path] => 7.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\phpF392.tmp
+            [error] => 0
+            [size] => 18884
+        )
+
+)
+
+Result: OK
+
+--- 2026-03-11 16:00:05 ---
+POST: Array
+(
+    [name] => Miếng dán kính cường lực iPhone Air UniQ
+    [price] => 40000
+    [stock_quantity] => 5
+    [description] => 
+    [category_id] => 1
+    [promo_category_id] => 
+    [discount_percent] => 0
+)
+
+FILES: Array
+(
+    [image] => Array
+        (
+            [name] => 8.jpg
+            [full_path] => 8.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php74F8.tmp
+            [error] => 0
+            [size] => 16516
+        )
+
+)
+
+Result: OK
+
+--- 2026-03-11 16:00:36 ---
+POST: Array
+(
+    [name] => Miếng dán kính cường lực iPhone 17 Pro Jcpal
+    [price] => 30000
+    [stock_quantity] => 8
+    [description] => 
+    [category_id] => 1
+    [promo_category_id] => 
+    [discount_percent] => 0
+)
+
+FILES: Array
+(
+    [image] => Array
+        (
+            [name] => 9.jpg
+            [full_path] => 9.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\phpEE02.tmp
+            [error] => 0
+            [size] => 15996
+        )
+
+)
+
+Result: OK
+
+--- 2026-03-12 04:42:36 ---
+POST: Array
+(
+    [name] => Adapter chuyển đổi Type C 5 in 1 Ugreen CM511 15596
+    [price] => 300000
+    [stock_quantity] => 5
+    [description] => 
+    [category_id] => -1
+    [promo_category_id] => 
+    [discount_percent] => 20
+)
+
+FILES: Array
+(
+    [image] => Array
+        (
+            [name] => 11.jpg
+            [full_path] => 11.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php8E7B.tmp
+            [error] => 0
+            [size] => 35894
+        )
+
+)
+
+Result: OK
+
+--- 2026-03-12 07:23:23 ---
+POST: Array
+(
+    [name] => Sạc nhanh 4 cổng USB Type-C PD 100W Ugreen Robot Uno X688 45515B
+    [price] => 400000
+    [stock_quantity] => 4
+    [description] => 
+    [category_id] => 5
+    [promo_category_id] => 
+    [discount_percent] => 0
+)
+
+FILES: Array
+(
+    [image] => Array
+        (
+            [name] => 11.jpg
+            [full_path] => 11.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\phpBF92.tmp
+            [error] => 0
+            [size] => 35894
+        )
+
+)
+
+Result: OK
+
+--- 2026-03-12 07:52:52 ---
+POST: Array
+(
+    [name] => Sạc nhanh 4 cổng USB Type-C PD 100W Ugreen Robot Uno X688 45515B
+    [price] => 2000000
+    [stock_quantity] => 1
+    [description] => 
+    [category_id] => 5
+    [promo_category_id] => 
+    [discount_percent] => 0
+)
+
+FILES: Array
+(
+    [image] => Array
+        (
+            [name] => 9.jpg
+            [full_path] => 9.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\phpBED5.tmp
+            [error] => 0
+            [size] => 15996
+        )
+
+)
+
+Result: OK
+
+--- 2026-03-12 07:54:44 ---
+POST: Array
+(
+    [name] => Sạc nhanh 4 cổng USB Type-C PD 100W Ugreen Robot Uno X688 45515B11
+    [price] => 1000000
+    [stock_quantity] => 0
+    [description] => 
+    [category_id] => 2
+    [promo_category_id] => 
+    [discount_percent] => 0
+)
+
+FILES: Array
+(
+    [image] => Array
+        (
+            [name] => 11.jpg
+            [full_path] => 11.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php756F.tmp
+            [error] => 0
+            [size] => 35894
+        )
+
+)
+
+Result: OK
+
